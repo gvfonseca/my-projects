@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800"><defs><marker id="ah-9aa5b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b1"/></marker><marker id="as-9aa5b1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9aa5b1"/></marker><marker id="ah-047857" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="as-047857" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#047857"/></marker><marker id="ah-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-f59e0b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#f59e0b"/></marker><marker id="ah-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="as-64748b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#64748b"/></marker><marker id="ah-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="as-2563eb" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2563eb"/></marker><marker id="ah-10b981" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker><marker id="as-10b981" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#10b981"/></marker><marker id="ah-8b5cf6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker><marker id="as-8b5cf6" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#8b5cf6"/></marker><marker id="ah-b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="as-b91c1c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#b91c1c"/></marker><marker id="ah-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="as-1f2933" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1f2933"/></marker><marker id="ah-52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="as-52606d" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#52606d"/></marker><marker id="ah-6366f1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6366f1"/></marker><marker id="as-6366f1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#6366f1"/></marker><marker id="ah-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="as-ea580c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#ea580c"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="start">Software architecture</text>
+<text x="30" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#52606d" text-anchor="start">~20k lines of C and Python across three nodes: a Linux cockpit, two Zephyr RTOS zone controllers, and a shared distributed-systems layer compiled into all three.</text>
+<rect x="30" y="95" width="370" height="420" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="44" y="119" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">N1 · Cockpit (Linux, C)</text>
+<text x="44" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">real-time threads, SocketCAN</text>
+<rect x="48" y="147" width="78" height="26" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="87.0" y="164.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">UDP_RX</text>
+<text x="138" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">wheel packet → CTRL on can0 and can1</text>
+<rect x="48" y="181" width="78" height="26" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="87.0" y="198.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">can_rx</text>
+<text x="138" y="199" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">heartbeats, faults, force feedback</text>
+<rect x="48" y="215" width="78" height="26" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="87.0" y="232.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">timer</text>
+<text x="138" y="233" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">HB every 20 ms, bus monitor every 5 ms,</text>
+<text x="138" y="267" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">blinker master, fault queue</text>
+<rect x="48" y="283" width="78" height="26" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="87.0" y="300.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">raft</text>
+<text x="138" y="301" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">election, log, time master, relay</text>
+<text x="48" y="341" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">Writes never block: a bus with no ACK fails fast</text>
+<text x="48" y="359" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">instead of stalling the brake path.</text>
+<rect x="48" y="395" width="334" height="50" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.3"/>
+<text x="215.0" y="418.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1f2933" text-anchor="middle">Driver-station proxy (Python)</text>
+<text x="215.0" y="433.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">wheel → UDP, buttons, scripted test inputs</text>
+<rect x="430" y="95" width="780" height="420" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="444" y="119" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">N2 / N3 · Zone controllers (Zephyr RTOS, C)</text>
+<text x="444" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">preemptive priority threads, highest first</text>
+<rect x="450" y="143" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">2</text>
+<text x="498" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">MCP2515 driver ×2</text>
+<text x="700" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">SPI frame read on interrupt</text>
+<rect x="450" y="176" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="193" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">3</text>
+<text x="498" y="193" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">relay</text>
+<text x="700" y="193" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">forward first copies across buses when routed</text>
+<rect x="450" y="209" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">4</text>
+<text x="498" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">dispatch</text>
+<text x="700" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">dedup by (ID, seq), CRC-8 and range checks</text>
+<rect x="450" y="242" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="259" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">5</text>
+<text x="498" y="259" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">steer / drive</text>
+<text x="700" y="259" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">servo follows wheel · brake / coast / target speed</text>
+<rect x="450" y="275" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">6</text>
+<text x="498" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">speed PID</text>
+<text x="700" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">encoders → feedforward + PI → motor duty (N3)</text>
+<rect x="450" y="308" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="325" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">5</text>
+<text x="498" y="325" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">blink · test button</text>
+<text x="700" y="325" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">lamps follow cockpit · local fault injection</text>
+<rect x="450" y="341" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">7</text>
+<text x="498" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">heartbeat TX</text>
+<text x="700" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">20 ms on both buses, no drift</text>
+<rect x="450" y="374" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">8</text>
+<text x="498" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">bus monitor + zone FSM</text>
+<text x="700" y="391" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">DEG at 44 ms, zone lost at 66 ms, watchdog</text>
+<rect x="450" y="407" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="424" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">10</text>
+<text x="498" y="424" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">current monitor</text>
+<text x="700" y="424" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">servo 10 kHz / motors 1 kHz, overload trip</text>
+<rect x="450" y="440" width="34" height="24" rx="5" fill="#ffffff" stroke="#10b981"/>
+<text x="467" y="457" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2933" text-anchor="middle">—</text>
+<text x="498" y="457" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">Raft + time sync</text>
+<text x="700" y="457" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#1f2933" text-anchor="start">consensus, event log, global clock</text>
+<text x="450" y="494" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">Priorities set from a response-time analysis so the brake path always wins.</text>
+<rect x="30" y="545" width="1180" height="160" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="44" y="569" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">Shared layer (same C sources built into all three nodes)</text>
+<rect x="50" y="590" width="214" height="96" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.3"/>
+<text x="157" y="618" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="middle">Message catalog</text>
+<text x="157" y="642" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">11-bit IDs ordered by deadline,</text>
+<text x="157" y="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">CRC-8, sequence counters</text>
+<rect x="282" y="590" width="214" height="96" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.3"/>
+<text x="389" y="618" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="middle">Raft consensus</text>
+<text x="389" y="642" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">leader election + pre-vote,</text>
+<text x="389" y="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">replicated, compacted log</text>
+<rect x="514" y="590" width="214" height="96" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.3"/>
+<text x="621" y="618" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="middle">CAN transport</text>
+<text x="621" y="642" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">fragmentation / reassembly,</text>
+<text x="621" y="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">bounded TX in-flight budget</text>
+<rect x="746" y="590" width="214" height="96" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.3"/>
+<text x="853" y="618" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="middle">Global time sync</text>
+<text x="853" y="642" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">leader REF every 20 ms,</text>
+<text x="853" y="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">offset slew + drift estimate</text>
+<rect x="978" y="590" width="214" height="96" rx="8" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.3"/>
+<text x="1085" y="618" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="middle">Routing + relay</text>
+<text x="1085" y="642" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">committed link graph decides</text>
+<text x="1085" y="660" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2933" text-anchor="middle">which node bridges the buses</text>
+<path d="M215.0,545.0 L209.0,534.0 L221.0,534.0 z" fill="#8b5cf6"/>
+<path d="M215.0,515.0 L221.0,526.0 L209.0,526.0 z" fill="#8b5cf6"/>
+<path d="M 215.0,525.0 L 215.0,535.0" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+<path d="M820.0,545.0 L814.0,534.0 L826.0,534.0 z" fill="#8b5cf6"/>
+<path d="M820.0,515.0 L826.0,526.0 L814.0,526.0 z" fill="#8b5cf6"/>
+<path d="M 820.0,525.0 L 820.0,535.0" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+<rect x="30" y="725" width="1180" height="55" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="50" y="758" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2933" text-anchor="start">Verification:</text>
+<text x="150" y="758" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">13 host unit-test suites (Raft, transport, routing, time sync, PID, overload) · response-time analysis · oscilloscope timing on the PCB</text>
+</svg>

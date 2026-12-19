@@ -66,7 +66,31 @@ The LiDAR baseline reproduces the original paper's behavior in all three environ
 
 [Project Repository: stereo-lidar-visual-odometry](https://github.com/gvfonseca/stereo-lidar-visual-odometry) · [Final Report (PDF)](https://github.com/gvfonseca/stereo-lidar-visual-odometry/blob/main/report/root.pdf)
 
-### 3. Portrait Mode
+### 3. Fault-Tolerant Drive-by-Wire Car
+**Yash Watal, Gustavo Fonseca, Yuyang Wu** · 18-649 Distributed Embedded Systems · Carnegie Mellon University · Fall 2026
+
+**Motivation**: In a drive-by-wire vehicle, steering and braking are only messages on a network, so a single failed wire or controller must never leave the car uncontrolled. We wanted to build a small car the way production vehicle networks are built: hard deadlines on every path, a defined safe state for every fault, and redundancy throughout.
+
+**Description**: A three-node car driven from a steering wheel and pedals. A Raspberry Pi cockpit and two STM32 zone controllers (steering and drivetrain) talk over two redundant CAN buses, and any node can relay between the buses when a link fails. We designed the full stack ourselves:
+- **Custom 4-layer PCB** (250 × 118 mm, 280+ parts) that carries the whole car's electronics: power, both zone controllers, six CAN interfaces, and the Pi interface
+- **Real-time firmware** on Zephyr RTOS and Linux, with task priorities set from a worst-case response-time analysis
+- **Distributed layer over CAN** with Raft consensus, message fragmentation, and global time sync across the nodes
+- **Fail-safe behavior**: on any fault the car brakes, centers the steering, and flashes its hazards, then recovers on its own once the fault clears
+
+Measured on the oscilloscope, a brake command reaches the motors in 700 µs end to end (1.18 ms when relayed through a third node), well within the 2 ms deadline.
+
+<table>
+<tr>
+<td align="center" width="35%"><a href="./Drive_By_Wire_Car"><img src="./Drive_By_Wire_Car/media/demo.gif" width="200" alt="The car driving across the lab floor"></a><br><sub>Driving the car from a steering wheel.</sub></td>
+<td align="center" width="65%"><a href="./Drive_By_Wire_Car#hardware-custom-pcb"><img src="./Drive_By_Wire_Car/images/pcb_3d_iso.png" width="440" alt="3D render of the custom 4-layer PCB"></a><br><sub>Our custom 4-layer PCB.</sub></td>
+</tr>
+</table>
+
+**Skills Used**: PCB Design (KiCad), Embedded C, Zephyr RTOS, Linux SocketCAN, CAN Bus, Real-Time Scheduling and Response-Time Analysis, Distributed Consensus (Raft), Clock Synchronization, Fault-Tolerant Design, Motor Control (PID), Oscilloscope Debugging.
+
+[Project Link](./Drive_By_Wire_Car)
+
+### 4. Portrait Mode
 **Motivation**: Have you ever taken a picture using Portrait Mode on an iPhone? Is it not cool that they are able to highlight the subject and foreground while blurring the background in real-time?
 
 **Description**: Implemented the portrait mode in an Android application, featuring foreground-background segmentation and dynamic video feed manipulation. 
@@ -75,7 +99,7 @@ The LiDAR baseline reproduces the original paper's behavior in all three environ
 
 [Project Link](./Portrait_Mode)
 
-### 4. Spy Camera Localization
+### 5. Spy Camera Localization
 **Motivation**: How can we locate a hidden spy camera? What if we could sniff the packets or messages transmitted by the camera with a portable device that locates the camera?
 
 **Description**: In this project, we utilized an IMU (Inertial Measurement Unit), WiFi receiver, and a Raspberry Pi and developed code to process the IMU and RSSI data to estimate the location of hidden WiFi cameras or transmitters. Our code combined trajectory plotting, signal strength analysis, and real-time feedback for precise positioning.  
@@ -84,7 +108,7 @@ The LiDAR baseline reproduces the original paper's behavior in all three environ
 
 [Project Link](./Spy_Camera_Localization)
 
-### 5. Implementation of the game "Binding of Issac" on an FPGA
+### 6. Implementation of the game "Binding of Issac" on an FPGA
 **Motivation**: "Binding of Issac" is an action-adventure 2D game which my partner and I both enjoyed and wanted to recreate with a twist.
 
 **Description**: Our game, "Binding of an ECE Major", is a game designed purely with digital logic in an FPGA; i.e., no software was compiled or interpreted. The game only uses sequential and combinatorial digital circuits. 
@@ -93,7 +117,7 @@ The LiDAR baseline reproduces the original paper's behavior in all three environ
 
 [Project Link](./Binding_of_ECE_game)
 
-### 6. Reproducing "Understanding Deep Learning Requires Rethinking Generalization" by Zhang et al., 2017.
+### 7. Reproducing "Understanding Deep Learning Requires Rethinking Generalization" by Zhang et al., 2017.
 **Motivation**: To get more experience with machine learning, my group and I decided to reproduce an influencial paper in the field.
 
 **Description**: We reproduced the key experiments decribed in Zhang's paper, discussing deep learning generalization and the effects of regularization and data corruption on model performance.  
@@ -102,7 +126,7 @@ The LiDAR baseline reproduces the original paper's behavior in all three environ
 
 [Project Link](./CNN_Reproducibility_Challenge)
 
-### 7. Comparing JPEG vs JPEG2000
+### 8. Comparing JPEG vs JPEG2000
 **Motivation**: JPEG2000 is an evolution of JPEG's image compression standard. However, it is not widely adopted. What are we missing my not adpoting JPEG2000?
 
 **Description**: An in-depth analysis of image compression techniques comparing Progressive and Hierarchical JPEG formats with JPEG2000, focusing on compression efficiency, load times, and their impact on web performance.  

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="710" viewBox="0 0 1240 710"><defs><marker id="ah-9aa5b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b1"/></marker><marker id="as-9aa5b1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9aa5b1"/></marker><marker id="ah-047857" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker><marker id="as-047857" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#047857"/></marker><marker id="ah-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-f59e0b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#f59e0b"/></marker><marker id="ah-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="as-64748b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#64748b"/></marker><marker id="ah-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="as-2563eb" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2563eb"/></marker><marker id="ah-10b981" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#10b981"/></marker><marker id="as-10b981" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#10b981"/></marker><marker id="ah-8b5cf6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8b5cf6"/></marker><marker id="as-8b5cf6" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#8b5cf6"/></marker><marker id="ah-b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="as-b91c1c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#b91c1c"/></marker><marker id="ah-1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="as-1f2933" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1f2933"/></marker><marker id="ah-52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="as-52606d" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#52606d"/></marker><marker id="ah-6366f1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6366f1"/></marker><marker id="as-6366f1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#6366f1"/></marker><marker id="ah-ea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="as-ea580c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#ea580c"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="start">Drive-by-wire car: system architecture</text>
+<text x="30" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#52606d" text-anchor="start">Three nodes on two redundant CAN buses. Any single bus fault, and any double fault that leaves a path through a third node, keeps the car drivable.</text>
+<rect x="30" y="95" width="250" height="205" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="44" y="119" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">Driver station</text>
+<text x="44" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">laptop + Logitech wheel &amp; pedals</text>
+<text x="52" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Reads steering, throttle, brake</text>
+<circle cx="44" cy="153.5" r="2.2" fill="#64748b"/>
+<text x="52" y="177" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Sends 50 Hz UDP packets</text>
+<circle cx="44" cy="172.5" r="2.2" fill="#64748b"/>
+<text x="52" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Buttons: blinkers, reverse</text>
+<circle cx="44" cy="191.5" r="2.2" fill="#64748b"/>
+<text x="52" y="215" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Self-test, fault injection</text>
+<circle cx="44" cy="210.5" r="2.2" fill="#64748b"/>
+<path d="M380.0,175.0 L368.6,181.2 L368.6,168.8 z" fill="#64748b"/>
+<path d="M 280.0,175.0 L 369.6,175.0" fill="none" stroke="#64748b" stroke-width="2.2"/>
+<text x="330" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#52606d" text-anchor="middle">UDP / Wi-Fi</text>
+<path d="M280.0,215.0 L290.2,209.4 L290.2,220.6 z" fill="#64748b"/>
+<path d="M 380.0,215.0 L 289.2,215.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="330" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#52606d" text-anchor="middle">force feedback</text>
+<rect x="380" y="95" width="420" height="205" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="394" y="119" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">N1 · Cockpit</text>
+<text x="394" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">Raspberry Pi 4 · Linux · C / SocketCAN</text>
+<text x="402" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Turns wheel packets into CRC-protected CTRL frames</text>
+<circle cx="394" cy="153.5" r="2.2" fill="#6366f1"/>
+<text x="402" y="177" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Blinker master, heartbeat monitor, fault manager</text>
+<circle cx="394" cy="172.5" r="2.2" fill="#6366f1"/>
+<text x="402" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Raft node: consensus, global time, relay</text>
+<circle cx="394" cy="191.5" r="2.2" fill="#6366f1"/>
+<text x="402" y="215" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Status LEDs + self-test switch on the PCB</text>
+<circle cx="394" cy="210.5" r="2.2" fill="#6366f1"/>
+<rect x="400" y="245" width="180" height="42" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="490.0" y="270.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">2× MCP2515 + SN65HVD230</text>
+<rect x="600" y="245" width="180" height="42" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="1.3"/>
+<text x="690.0" y="270.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2933" text-anchor="middle">40-pin ribbon to the Pi</text>
+<rect x="860" y="95" width="350" height="205" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.6"/>
+<text x="874" y="119" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">Power (on the PCB)</text>
+<text x="874" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">12 V battery in</text>
+<text x="882" y="158" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">XT60 → 12 A fuse → reverse-polarity PFET</text>
+<circle cx="874" cy="153.5" r="2.2" fill="#ef4444"/>
+<text x="882" y="177" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">3× TPS564252 buck converters:</text>
+<circle cx="874" cy="172.5" r="2.2" fill="#ef4444"/>
+<text x="882" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">   5 V  → Raspberry Pi</text>
+<circle cx="874" cy="191.5" r="2.2" fill="#ef4444"/>
+<text x="882" y="215" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">   3.3 V → MCUs, CAN controllers</text>
+<circle cx="874" cy="210.5" r="2.2" fill="#ef4444"/>
+<text x="882" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">   8 V  → steering servo</text>
+<circle cx="874" cy="229.5" r="2.2" fill="#ef4444"/>
+<text x="882" y="253" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">12 V → L298P motor H-bridge</text>
+<circle cx="874" cy="248.5" r="2.2" fill="#ef4444"/>
+<path d="M 60.0,360.0 L 1210.0,360.0" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M 60.0,392.0 L 1210.0,392.0" fill="none" stroke="#ea580c" stroke-width="4"/>
+<text x="60" y="351" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">CAN A · 500 kbit/s</text>
+<text x="60" y="413" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="start">CAN B · 500 kbit/s</text>
+<path d="M 560.0,300.0 L 560.0,360.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="560" cy="360" r="4.5" fill="#2563eb"/>
+<path d="M 620.0,300.0 L 620.0,392.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="620" cy="392" r="4.5" fill="#ea580c"/>
+<rect x="150" y="450" width="440" height="240" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="164" y="474" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">N2 · Front zone (steering)</text>
+<text x="164" y="493" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">STM32F401RE · Zephyr RTOS</text>
+<text x="172" y="513" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Steering servo PWM, follows the wheel</text>
+<circle cx="164" cy="508.5" r="2.2" fill="#10b981"/>
+<text x="172" y="532" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Servo current sense (INA180, 10 kHz) + overload trip</text>
+<circle cx="164" cy="527.5" r="2.2" fill="#10b981"/>
+<text x="172" y="551" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Front blinkers synced to the cockpit</text>
+<circle cx="164" cy="546.5" r="2.2" fill="#10b981"/>
+<text x="172" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Relays frames between buses when the graph needs it</text>
+<circle cx="164" cy="565.5" r="2.2" fill="#10b981"/>
+<text x="172" y="589" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Local test button, watchdog, DEG / ERR LEDs</text>
+<circle cx="164" cy="584.5" r="2.2" fill="#10b981"/>
+<rect x="170" y="615" width="190" height="56" rx="6" fill="#ffffff" stroke="#10b981" stroke-width="1.3"/>
+<text x="265.0" y="641.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">Steering servo</text>
+<text x="265.0" y="656.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">8 V rail, current-sensed</text>
+<rect x="380" y="615" width="190" height="56" rx="6" fill="#ffffff" stroke="#10b981" stroke-width="1.3"/>
+<text x="475.0" y="641.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">2× CAN interfaces</text>
+<text x="475.0" y="656.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">MCP2515 over SPI</text>
+<rect x="650" y="450" width="560" height="240" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.6"/>
+<text x="664" y="474" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="start">N3 · Rear zone (drivetrain)</text>
+<text x="664" y="493" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#52606d" text-anchor="start" font-style="italic">STM32F401RE · Zephyr RTOS</text>
+<text x="672" y="513" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Throttle / brake / reverse from CTRL</text>
+<circle cx="664" cy="508.5" r="2.2" fill="#f59e0b"/>
+<text x="672" y="532" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Speed PID on wheel encoders (10 ms loop)</text>
+<circle cx="664" cy="527.5" r="2.2" fill="#f59e0b"/>
+<text x="672" y="551" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Dynamic braking whenever the system is not NORMAL</text>
+<circle cx="664" cy="546.5" r="2.2" fill="#f59e0b"/>
+<text x="672" y="570" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Per-motor current sense (ACS712) + overload trip</text>
+<circle cx="664" cy="565.5" r="2.2" fill="#f59e0b"/>
+<text x="672" y="589" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2933" text-anchor="start">Rear blinkers, relay, test button, watchdog</text>
+<circle cx="664" cy="584.5" r="2.2" fill="#f59e0b"/>
+<rect x="670" y="615" width="160" height="56" rx="6" fill="#ffffff" stroke="#f59e0b" stroke-width="1.3"/>
+<text x="750.0" y="641.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">L298P H-bridge</text>
+<text x="750.0" y="656.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">12 V, 2 channels</text>
+<rect x="845" y="615" width="170" height="56" rx="6" fill="#ffffff" stroke="#f59e0b" stroke-width="1.3"/>
+<text x="930.0" y="641.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">2 DC motors</text>
+<text x="930.0" y="656.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">+ quadrature encoders</text>
+<rect x="1030" y="615" width="160" height="56" rx="6" fill="#ffffff" stroke="#f59e0b" stroke-width="1.3"/>
+<text x="1110.0" y="641.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">2× CAN interfaces</text>
+<text x="1110.0" y="656.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#52606d" text-anchor="middle">MCP2515 over SPI</text>
+<path d="M 330.0,360.0 L 330.0,450.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="330" cy="360" r="4.5" fill="#2563eb"/>
+<path d="M 390.0,392.0 L 390.0,450.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="390" cy="392" r="4.5" fill="#ea580c"/>
+<path d="M 880.0,360.0 L 880.0,450.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="880" cy="360" r="4.5" fill="#2563eb"/>
+<path d="M 940.0,392.0 L 940.0,450.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="940" cy="392" r="4.5" fill="#ea580c"/>
+</svg>
