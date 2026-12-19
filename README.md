@@ -9,19 +9,37 @@ Welcome to my portfolio! This repository contains a collection of my past projec
 
 ## Projects
 ### 1. Fusion of Visual and Near-Infrared Images Using Multi-Step Wavelet Transform and Shadow Enhancement
-**Published at IEEE ISM 2026** · with Prof. Pierre Moulin (UIUC)
+**Gustavo V. B. Fonseca, Pierre Moulin** · University of Illinois Urbana-Champaign · *IEEE International Symposium on Multimedia (ISM) 2026*
 
-**Motivation**: Near-infrared (NIR) images capture detail that visual photos lose to shadows, haze, saturation, or low contrast. Fusing the two can recover that detail for applications like remote sensing, surveillance, and photography.
+**Motivation**: Near-infrared (NIR) images carry information that is missing from the visible spectrum, especially in highly saturated areas, shadows, and haze. Fusing a NIR image into its visual (VIS) counterpart can bring that lost detail back.
 
-**Description**: Building on Zhang et al. (CVPR 2008), I developed a VIS/NIR fusion method with two extensions: a shadow-enhanced weighting mask that uses NIR-based shadow detection to pull detail out of dark regions, and a multi-step wavelet decomposition that transfers contrast and texture at several scales instead of one. Only the brightness channel is changed, so colors stay true. On 473 image pairs from the EPFL RGB-NIR Scene Dataset, the method improves PSNR, SSIM, and LPIPS over the original approach (e.g., +4.5 dB PSNR gain on a shadowed wall scene, vs. +0.6 dB for the baseline).
+**Description**: Improving on the general-purpose enhancement algorithm of Zhang et al. (CVPR 2008), we propose a VIS/NIR fusion method designed specifically for images with shadows. It extends Zhang's method in two ways:
+- **Shadow-enhanced mask (WRM\*)**: combines Zhang's Weighted Region Mask with NIR-based shadow detection (Rüfenacht et al., TPAMI 2013), so shadowed areas receive more enhancement, controlled by a shadow enhancement level *E*.
+- **Multi-step wavelet decomposition**: performs *K* wavelet decomposition steps instead of one, transferring contrast (bilateral filtering and histogram matching) and texture (subband blending) at every scale.
 
-<a href="https://github.com/gvfonseca/FusionVisNirEnhancement"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0005_oldbuilding/K4_E0.5.png" width="600" alt="Enhanced image of a shadowed stone wall and courtyard, with detail recovered in the dark regions"></a>
+Only the brightness channel is modified, so the original colors are preserved. We tested the method on 473 VIS/NIR pairs from the EPFL RGB-NIR Scene Dataset using PSNR, LPIPS, and SSIM with the NIR image as the reference, and it significantly improves on Zhang et al. across a variety of conditions.
 
-*Enhanced result on a shadowed wall scene (K = 4, E = 0.5). See the repository for side-by-side comparisons.*
+<table>
+<tr>
+<td align="center"><a href="https://github.com/gvfonseca/FusionVisNirEnhancement/blob/main/examples/results/0000_country/README.md"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0000_country/K4_E0.5.png" width="190" alt="Tree scene enhanced"><br><b>Tree</b></a></td>
+<td align="center"><a href="https://github.com/gvfonseca/FusionVisNirEnhancement/blob/main/examples/results/0005_oldbuilding/README.md"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0005_oldbuilding/K4_E0.5.png" width="190" alt="Wall scene enhanced"><br><b>Wall</b></a></td>
+<td align="center"><a href="https://github.com/gvfonseca/FusionVisNirEnhancement/blob/main/examples/results/0012_street/README.md"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0012_street/K4_E0.5.png" width="190" alt="Road scene enhanced"><br><b>Road</b></a></td>
+<td align="center"><a href="https://github.com/gvfonseca/FusionVisNirEnhancement/blob/main/examples/results/0069_urban/README.md"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0069_urban/K4_E0.5.png" width="190" alt="Apartment scene enhanced"><br><b>Apartment</b></a></td>
+</tr>
+</table>
 
-**Skills Used**: Python, Wavelet Transform, Bilateral Filtering, Histogram Matching, Shadow Detection, Texture and Contrast Transfer, Image Quality Metrics (PSNR, SSIM, LPIPS), Research Writing.
+*Our results (E = 0.5, K = 4). Click an example to see its VIS/NIR pair, the comparison with Zhang et al., and the metrics for every setting.*
 
-[Project Repository: FusionVisNirEnhancement](https://github.com/gvfonseca/FusionVisNirEnhancement)
+| Image | PSNR gain over VIS, Zhang et al. | PSNR gain over VIS, ours |
+|---|--:|--:|
+| Tree | 0.12 dB | **0.66 dB** |
+| Wall | 0.60 dB | **4.50 dB** |
+| Road | -0.01 dB | **0.83 dB** |
+| Apartment | 0.07 dB | **0.64 dB** |
+
+**Skills Used**: Python, NumPy, OpenCV, PyWavelets, scikit-image, PyTorch (LPIPS), Wavelet Transform, Bilateral Filtering, Histogram Matching, Shadow Detection, Image Quality Metrics (PSNR, SSIM, LPIPS), Research Writing.
+
+[Project Repository: FusionVisNirEnhancement](https://github.com/gvfonseca/FusionVisNirEnhancement) (code, all example results, and scripts to reproduce the paper's figures)
 
 ### 2. Portrait Mode
 **Motivation**: Have you ever taken a picture using Portrait Mode on an iPhone? Is it not cool that they are able to highlight the subject and foreground while blurring the background in real-time?
