@@ -1,0 +1,6 @@
+[submodule "FusionVisNirEnhancement"]
+	path = FusionVisNirEnhancement
+	url = https://github.com/gvfonseca/FusionVisNirEnhancement.git
+[submodule "stereo-lidar-visual-odometry"]
+	path = stereo-lidar-visual-odometry
+	url = https://github.com/gvfonseca/stereo-lidar-visual-odometry.git

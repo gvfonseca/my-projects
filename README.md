@@ -41,7 +41,31 @@ Only the brightness channel is modified, so the original colors are preserved. W
 
 [Project Repository: FusionVisNirEnhancement](https://github.com/gvfonseca/FusionVisNirEnhancement) (code, all example results, and scripts to reproduce the paper's figures)
 
-### 2. Portrait Mode
+### 2. Stereo Visual Odometry with FoundationStereo Depth and a LiDAR Baseline
+**Gustavo Fonseca, Ethan Crook** · 16-833 Robot Localization and Mapping · Carnegie Mellon University · Fall 2026
+
+**Motivation**: Monocular visual odometry recovers motion only up to scale. Depth fixes that, but in open environments a LiDAR returns very little of it. Could dense depth from a stereo camera fill the gaps?
+
+**Description**: We re-implemented the depth-enhanced visual odometry pipeline of Zhang, Kaess & Singh (2017): feature tracking with Lucas-Kanade optical flow, depth registration from point clouds, frame-to-frame motion estimation with bi-square-weighted Levenberg-Marquardt, and windowed bundle adjustment. We then extended it to take dense point clouds produced from stereo images by FoundationStereo, in place of the LiDAR or alongside it. We compared four depth sources on data we collected around the CMU campus with a stereo camera and LiDAR rig on an NVIDIA Jetson Thor:
+- **LiDAR**: LiDAR point clouds only (the baseline, replicating the original paper)
+- **Stereo**: FoundationStereo point clouds only
+- **Naive Fusion**: LiDAR and stereo clouds concatenated into one cloud
+- **Smart Fusion**: LiDAR first, with stereo depth as a lower-confidence fallback when LiDAR has none for a feature
+
+The LiDAR baseline reproduces the original paper's behavior in all three environments we tested. Stereo depth helps in large indoor scenes, where Smart Fusion is the most robust option, but it breaks down at glass and beyond its roughly 10 m range outdoors.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/gvfonseca/stereo-lidar-visual-odometry#2-open-indoor-cic-atrium"><img src="https://raw.githubusercontent.com/gvfonseca/stereo-lidar-visual-odometry/main/report/hallway_combined_trajectory_plot.png" width="300" alt="CIC Atrium trajectories for all four depth sources against ground truth"></a><br><sub>All four depth sources tracking the CIC Atrium loop without loop closure.</sub></td>
+<td align="center" width="50%"><a href="https://github.com/gvfonseca/stereo-lidar-visual-odometry#hardware"><img src="https://raw.githubusercontent.com/gvfonseca/stereo-lidar-visual-odometry/main/report/LiDAR_rig.jpg" width="300" alt="Stereo camera and LiDAR rig on a push cart"></a><br><sub>Our stereo camera and LiDAR rig (provided by Prof. Anthony Rowe's lab).</sub></td>
+</tr>
+</table>
+
+**Skills Used**: Python, OpenCV, Open3D, SciPy, Visual Odometry, Feature Tracking, Nonlinear Least Squares (Levenberg-Marquardt), Bundle Adjustment, LiDAR-Camera Calibration (ICP), Stereo Depth Estimation, Sensor Fusion.
+
+[Project Repository: stereo-lidar-visual-odometry](https://github.com/gvfonseca/stereo-lidar-visual-odometry) · [Final Report (PDF)](https://github.com/gvfonseca/stereo-lidar-visual-odometry/blob/main/report/root.pdf)
+
+### 3. Portrait Mode
 **Motivation**: Have you ever taken a picture using Portrait Mode on an iPhone? Is it not cool that they are able to highlight the subject and foreground while blurring the background in real-time?
 
 **Description**: Implemented the portrait mode in an Android application, featuring foreground-background segmentation and dynamic video feed manipulation. 
@@ -50,7 +74,7 @@ Only the brightness channel is modified, so the original colors are preserved. W
 
 [Project Link](./Portrait_Mode)
 
-### 3. Spy Camera Localization
+### 4. Spy Camera Localization
 **Motivation**: How can we locate a hidden spy camera? What if we could sniff the packets or messages transmitted by the camera with a portable device that locates the camera?
 
 **Description**: In this project, we utilized an IMU (Inertial Measurement Unit), WiFi receiver, and a Raspberry Pi and developed code to process the IMU and RSSI data to estimate the location of hidden WiFi cameras or transmitters. Our code combined trajectory plotting, signal strength analysis, and real-time feedback for precise positioning.  
@@ -59,7 +83,7 @@ Only the brightness channel is modified, so the original colors are preserved. W
 
 [Project Link](./Spy_Camera_Localization)
 
-### 4. Implementation of the game "Binding of Issac" on an FPGA
+### 5. Implementation of the game "Binding of Issac" on an FPGA
 **Motivation**: "Binding of Issac" is an action-adventure 2D game which my partner and I both enjoyed and wanted to recreate with a twist.
 
 **Description**: Our game, "Binding of an ECE Major", is a game designed purely with digital logic in an FPGA; i.e., no software was compiled or interpreted. The game only uses sequential and combinatorial digital circuits. 
@@ -68,7 +92,7 @@ Only the brightness channel is modified, so the original colors are preserved. W
 
 [Project Link](./Binding_of_ECE_game)
 
-### 5. Reproducing "Understanding Deep Learning Requires Rethinking Generalization" by Zhang et al., 2017.
+### 6. Reproducing "Understanding Deep Learning Requires Rethinking Generalization" by Zhang et al., 2017.
 **Motivation**: To get more experience with machine learning, my group and I decided to reproduce an influencial paper in the field.
 
 **Description**: We reproduced the key experiments decribed in Zhang's paper, discussing deep learning generalization and the effects of regularization and data corruption on model performance.  
@@ -77,7 +101,7 @@ Only the brightness channel is modified, so the original colors are preserved. W
 
 [Project Link](./CNN_Reproducibility_Challenge)
 
-### 6. Comparing JPEG vs JPEG2000
+### 7. Comparing JPEG vs JPEG2000
 **Motivation**: JPEG2000 is an evolution of JPEG's image compression standard. However, it is not widely adopted. What are we missing my not adpoting JPEG2000?
 
 **Description**: An in-depth analysis of image compression techniques comparing Progressive and Hierarchical JPEG formats with JPEG2000, focusing on compression efficiency, load times, and their impact on web performance.  
