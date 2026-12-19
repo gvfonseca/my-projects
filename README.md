@@ -1,10 +1,13 @@
 # Gustavo's Portfolio
-Welcome to my portfolio! This repository contains a collection of my past projects showcasing my skills in signal and image processing, computer vision, embedded programming, and software development.
+Welcome to my portfolio! This repository contains a collection of my past projects showcasing my skills in signal and image processing, computer vision, embedded and real-time systems, PCB design, and software development.
 
 ## About Me
 - Name: Gustavo Fonseca
 - Education: M.S. in Electrical and Computer Engineering, Carnegie Mellon University (December 2026); B.S. in Electrical Engineering, University of Illinois Urbana-Champaign (May 2025)
-- Expertise: Image and signal processing, computer vision and sensor fusion (visual odometry with stereo and LiDAR), and embedded systems (Raspberry Pi, NVIDIA Jetson, FPGAs, real-time Android)
+- Expertise:
+  - Image and signal processing, computer vision, and sensor fusion (visual odometry with stereo and LiDAR)
+  - Embedded and real-time systems: Zephyr RTOS, CAN bus, fault-tolerant distributed firmware, and PCB design
+  - Platforms: STM32, Raspberry Pi, NVIDIA Jetson, FPGAs, and Android
 - Contact: gvfonseca2003@gmail.com
 - LinkedIn: [linkedin.com/in/gustavo-v-fonseca](https://www.linkedin.com/in/gustavo-v-fonseca/)
 
