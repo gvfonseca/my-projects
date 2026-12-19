@@ -1,11 +1,12 @@
 # Gustavo's Portfolio
-Welcome to my portfolio! This repository contains a collection of my past projects showcasing my skills in signal and image processing, embedded programming, and software development.
+Welcome to my portfolio! This repository contains a collection of my past projects showcasing my skills in signal and image processing, computer vision, embedded programming, and software development.
 
 ## About Me
 - Name: Gustavo Fonseca
-- Current Position: Electrical Engineering Student at University of Illinois at Urbana Champaign (To graduate in May 2025)
-- Expertise: Embedded Signal Processing
+- Education: M.S. in Electrical and Computer Engineering, Carnegie Mellon University (December 2026); B.S. in Electrical Engineering, University of Illinois Urbana-Champaign (May 2025)
+- Expertise: Image and signal processing, computer vision and sensor fusion (visual odometry with stereo and LiDAR), and embedded systems (Raspberry Pi, NVIDIA Jetson, FPGAs, real-time Android)
 - Contact: gvfonseca2003@gmail.com
+- LinkedIn: [linkedin.com/in/gustavo-v-fonseca](https://www.linkedin.com/in/gustavo-v-fonseca/)
 
 ## Projects
 ### 1. Fusion of Visual and Near-Infrared Images Using Multi-Step Wavelet Transform and Shadow Enhancement
