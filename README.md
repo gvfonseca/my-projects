@@ -8,14 +8,20 @@ Welcome to my portfolio! This repository contains a collection of my past projec
 - Contact: gvfonseca2003@gmail.com
 
 ## Projects
-### 1. Fusion of Visual and Near-Infrared Images
-**Motivation**: There has been significant interest in the fusion of visual and near-infrared images for many applications, such as remote sensing, medical imaging, and surveillance. The near-infrared image contains details that are often absent in the visual image, particularly from shadows, strong saturation, or low contrast.
+### 1. Fusion of Visual and Near-Infrared Images Using Multi-Step Wavelet Transform and Shadow Enhancement
+**Published at IEEE ISM 2026** · with Prof. Pierre Moulin (UIUC)
 
-**Description**: For my Senior Thesis project, I am researching different methods for enhancing visual images with information present in near-infrared images using a variety of digital signal and image processing techniques. Beyond the theoretical analysis and development, this project also includes the implementation of these algorithms in an embedded platform (Raspberry Pi) that interfaces with 2 cameras: one visual camera and one near-infrared camera.
+**Motivation**: Near-infrared (NIR) images capture detail that visual photos lose to shadows, haze, saturation, or low contrast. Fusing the two can recover that detail for applications like remote sensing, surveillance, and photography.
 
-**Skills Used**: Wavelet Transform, Embedded Programming, Image Alignment, Algorithm Optimization, Bilateral Filtering, Image Quality metrics, Texture and Contrast Tranferring, Histogram Matching.  
+**Description**: Building on Zhang et al. (CVPR 2008), I developed a VIS/NIR fusion method with two extensions: a shadow-enhanced weighting mask that uses NIR-based shadow detection to pull detail out of dark regions, and a multi-step wavelet decomposition that transfers contrast and texture at several scales instead of one. Only the brightness channel is changed, so colors stay true. On 473 image pairs from the EPFL RGB-NIR Scene Dataset, the method improves PSNR, SSIM, and LPIPS over the original approach (e.g., +4.5 dB PSNR gain on a shadowed wall scene, vs. +0.6 dB for the baseline).
 
-[Project Link](./VIS_NIR_Image_Fusion)
+<a href="https://github.com/gvfonseca/FusionVisNirEnhancement"><img src="https://raw.githubusercontent.com/gvfonseca/FusionVisNirEnhancement/main/examples/results/0005_oldbuilding/K4_E0.5.png" width="600" alt="Enhanced image of a shadowed stone wall and courtyard, with detail recovered in the dark regions"></a>
+
+*Enhanced result on a shadowed wall scene (K = 4, E = 0.5). See the repository for side-by-side comparisons.*
+
+**Skills Used**: Python, Wavelet Transform, Bilateral Filtering, Histogram Matching, Shadow Detection, Texture and Contrast Transfer, Image Quality Metrics (PSNR, SSIM, LPIPS), Research Writing.
+
+[Project Repository: FusionVisNirEnhancement](https://github.com/gvfonseca/FusionVisNirEnhancement)
 
 ### 2. Portrait Mode
 **Motivation**: Have you ever taken a picture using Portrait Mode on an iPhone? Is it not cool that they are able to highlight the subject and foreground while blurring the background in real-time?
